@@ -1,6 +1,6 @@
 These comments were made on the Ruby Rogues mailing list.
 
-> This is how I explain it ... Ruby has Procs and Lambdas. Procs are created with Proc.new { }, lambdas are created with lambda {} and ->() {}.
+> This is how I explain it ... Ruby has Procs and Lambdas. Procs are created with `Proc.new { }`, lambdas are created with `lambda {}` and `->() {}`.
 
 > In Ruby 1.8, proc {} creates lambda, and Ruby 1.9 it creates procs (don't ask).
 
