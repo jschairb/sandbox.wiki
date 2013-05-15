@@ -1,6 +1,10 @@
 ## Situation
 
-A group of commands need to executed sequentially and should halt execution after the 1st failure.
+A group of commands needs to be executed sequentially and should halt execution after the 1st failure. For example, much of the work that I do requires manipulating state on remote devices via http/cli interfaces. I normally wrap these state manipulations in [[ServiceObjects]]. Given that we want to [[FailFast]] I need to ensure that I stop execution after the first failure instead of continuing on, thereby creating more havoc. In some cases, raising an exception might be the right thing to do, but given a stochastic environment, failures are not a unique condition.
+
+### First Thoughts
+
+I think I might have handled this in the past via a complex set of `if`/`else` statements or possibly through raising exceptions but each of those approaches is incorrect. The `if`/`else` approach increases code complexity by introducing multiple branches within a method. If an execution loop could possibly return something other than a success or failure, the complexity begins to grow exponentially.
 
 ### Transcript & Observer
 

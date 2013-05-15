@@ -1,3 +1,3 @@
-**Design**
+**Techniques**
 
 * [[HaltingExecutionLoops]]
