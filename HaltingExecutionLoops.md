@@ -18,9 +18,38 @@ end
 
 If the file cannot be generated, the operation cannot continue. Similarly, if the the process cannot place the file on the server, that's also a problem. If either of these actions fail, the process should terminate and a descriptive response/message should be returned.
 
-### First Thoughts
+### If/Else Statements
 
-I think I might have handled this in the past via a complex set of `if`/`else` statements or possibly through raising exceptions but each of those approaches is incorrect. The `if`/`else` approach increases code complexity by introducing multiple branches within a method. If an execution loop could possibly return something other than a success or failure, the complexity begins to grow exponentially.
+An inexperienced approach to this problem would be to capture the result of each action, evaluate the result, and determine the next course of action. Perhaps:
+
+```ruby
+def provision
+  file = FileGeneration.create(server, type)
+  if file.successful?
+    result = FilePlacement.execute(server, file)
+    if result.successful?
+      reboot_result = Commands::Reboot.execute(server)
+      if reboot_result.successful?
+        self.result  = :success
+        self.message = "Server was rebooted successfully."
+      else
+        self.result  = :failure
+        self.message = "Server could not be rebooted."
+      end
+    else
+      self.result  = :failure
+      self.message = "File could not be placed on the server."
+    end
+  else
+    self.result  = :failure
+    self.message = "File could not be generated."
+  end
+end
+```
+
+This method is a complex mess. There are multiple branches and each new action required adds complexity exponentially.
+
+### Raising Exceptions
 
 ### Transcript & Observer
 
