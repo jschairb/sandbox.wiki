@@ -1,10 +1,24 @@
-* invalidating a cache based on another value
-* ContextualInnerClass - Sassakclass sClassak?
-* WrappingPrimitiveStructures
+## Concepts
+
+* OpenClosedPrinciple
+* SingleResponsibilityPrinciple
+
+## Elements
+
 * Transcript
 * Observer
+
+## Guidelines
+
 * ConventionOverConfiguration
-* EmulateEstablishedInterfaces (to_json, attributes)
-* ClassMethodMacros
 * PreferGeneralityOverSpecificity
 * SegregateImportantThings
+
+## Techniques
+
+* ContextualInnerClass - Sassakclass(?) Sclassak(?)
+* ClassMethodMacros
+* EmulateEstablishedInterfaces (to_json, attributes)
+* InvalidatingCache based on another value
+* StranglerApplication
+* WrappingPrimitiveTypes

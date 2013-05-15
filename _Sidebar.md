@@ -6,6 +6,10 @@
 
 * [[AvoidExceptionsAsFlowControl]]
 
+**Miscellaneous**
+
+* [[FutureTopics]]
+
 **Techniques**
 
 * [[HaltingExecutionLoops]]
