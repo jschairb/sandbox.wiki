@@ -83,12 +83,18 @@ This is an improvement of sorts, however, [[AvoidExceptionsAsFlowControl]]. Addi
 
 ### Transcript & Observer
 
+The next approach that I gave some consideration to was use an existing [[Transcript]] class with an [[Observer]] to accumulate the results and raise a single focused error.
+
 ### Throw/Catch
+
+It was at this point I ran across [Throw, Catch, Raise, Rescue… I’m so confused!](http://rubylearning.com/blog/2011/07/12/throw-catch-raise-rescue-im-so-confused/), an article detailing usage of `try`/`catch` blocks. On the surface, this seemed like a great approach. The described purpose of these constructs was to halt execution of a deeply nested execution loop. I started by switching the observer from raising an error to throwing a `:halt` symbol. My spiked implementation looked like this:
 
 ```ruby
 def execute
 end
 ```
+
+This approach felt like an improvement on the various raises, but it still felt like using exceptions for flow control. I read all the warnings about not using `try`/`catch`, but I really felt this was the intended purpose of the mechanism.
 
 #### Pros
 
@@ -100,3 +106,5 @@ end
 * Could cause confusion that throws are not in the same file as catches
 
 ### Lambda Accumulator
+
+My final approach ended up being a bit of a conglomeration of several approaches.
