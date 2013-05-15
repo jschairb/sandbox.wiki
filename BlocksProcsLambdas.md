@@ -1,3 +1,5 @@
+**WIP**
+
 These comments were made on the Ruby Rogues mailing list.
 
 > This is how I explain it ... Ruby has Procs and Lambdas. Procs are created with `Proc.new { }`, lambdas are created with `lambda {}` and `->() {}`.
