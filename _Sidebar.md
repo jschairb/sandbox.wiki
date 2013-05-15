@@ -1,3 +1,7 @@
+**Concepts**
+
+* [[BlocksProcsLambdas]]
+
 **Guidelines**
 
 * [[AvoidExceptionsAsFlowControl]]
