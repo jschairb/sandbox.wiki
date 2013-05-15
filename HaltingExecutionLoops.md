@@ -1,3 +1,5 @@
+**WIP**
+
 ## Situation
 
 A group of commands needs to be executed sequentially and should halt execution after the 1st failure. For example, much of the work that I do requires manipulating state on remote devices via http/cli interfaces. I normally wrap these state manipulations in [[ServiceObjects]]. Given that we want to [[FailFast]] I need to ensure that I stop execution after the first failure instead of continuing on, thereby creating more havoc. In some cases, raising an exception might be the right thing to do, but given a stochastic environment, failures are not a unique condition.
