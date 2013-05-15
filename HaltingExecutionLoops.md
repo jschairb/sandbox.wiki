@@ -26,30 +26,60 @@ An inexperienced approach to this problem would be to capture the result of each
 def provision
   file = FileGeneration.create(server, type)
   if file.successful?
-    result = FilePlacement.execute(server, file)
-    if result.successful?
+    file_result = FilePlacement.execute(server, file)
+    if file_result.successful?
       reboot_result = Commands::Reboot.execute(server)
       if reboot_result.successful?
         self.result  = :success
-        self.message = "Server was rebooted successfully."
       else
         self.result  = :failure
-        self.message = "Server could not be rebooted."
       end
     else
       self.result  = :failure
-      self.message = "File could not be placed on the server."
     end
   else
     self.result  = :failure
-    self.message = "File could not be generated."
   end
 end
 ```
 
-This method is a complex mess. There are multiple branches and each new action required adds complexity exponentially.
+This method is a hot mess. There are multiple branches and each new action required adds complexity exponentially. It's difficult to determine what's happening and when. This approach isn't sustainable.
 
 ### Raising Exceptions
+
+Another common approach would be to push the success or failure into the service objects by having them raise exceptions before capturing them to determine the overall result.
+
+```ruby
+class FileGeneration
+  class FileCreationError < StandardError; end
+
+  def create
+    file = File.open(file_name, 'w') { |f| f.write << content }
+    raise FileCreationError unless File.exists?(file)
+  end
+end
+
+class FileProvisioning
+  attr_accessor :server
+
+  PROVISIONING_ERRORS = [
+    FileGeneration::FileError,
+    FilePlacement::CommunicationError,
+    Commands::ServerError
+  ]
+
+  def provision
+    FileGeneration.create(server, type)
+    FilePlacement.execute(server, file)
+    Commands::Reboot.execute(server)
+    self.result = :success
+  rescue *PROVISIONING_ERRORS => error
+    self.result = :failure
+  end
+end
+```
+
+This is an improvement of sorts, however, [[AvoidExceptionsAsFlowControl]]. Additionally, this approach breaks the [[Open/Closed Principle]] and [[ConventionOverConfiguration]] since adding an action requires adding the implementing service object as well as specifying each error it could legitimately raise.
 
 ### Transcript & Observer
 
