@@ -1,3 +1,7 @@
+**Guidelines**
+
+* [[AvoidExceptionsAsFlowControl]]
+
 **Techniques**
 
 * [[HaltingExecutionLoops]]
