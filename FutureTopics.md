@@ -12,6 +12,7 @@
 ## Guidelines
 
 * ConventionOverConfiguration
+* MaintainFrameworkAgnosticism
 * PreferGeneralityOverSpecificity
 * SegregateImportantThings
 
