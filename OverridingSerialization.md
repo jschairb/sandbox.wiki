@@ -62,7 +62,7 @@ class Song
 end
 ```
 
-**NOTE:** I am simplifying the actual implementation for easier explanation, please refer to the documentation for [`serializable_hash`](http://api.rubyonrails.org/classes/ActiveModel/Serialization.html#method-i-serializable_hash) and [`as_json`](http://api.rubyonrails.org/classes/ActiveModel/Serializers/JSON.html#method-i-as_json) further understanding.
+**NOTE:** I am simplifying the actual implementation for easier explanation, please refer to the documentation of [`serializable_hash`](http://api.rubyonrails.org/classes/ActiveModel/Serialization.html#method-i-serializable_hash) and [`as_json`](http://api.rubyonrails.org/classes/ActiveModel/Serializers/JSON.html#method-i-as_json) for further understanding.
 
 ### Implementing It
 
