@@ -116,4 +116,5 @@ If the logic for generating a representation is sufficiently complex, you might 
 * [Better Serialization, Less as_json](http://robots.thoughtbot.com/post/36676073713/better-serialization-less-as-json)
 * [GoF - Flyweight](http://en.wikipedia.org/wiki/Flyweight_pattern)
 * [GoF - Memento](http://en.wikipedia.org/wiki/Memento_pattern)
+* [Google Protocol Buffers](https://code.google.com/p/protobuf/)
 * [Railscasts: Active Model Serializers](http://railscasts.com/episodes/409-active-model-serializers)
