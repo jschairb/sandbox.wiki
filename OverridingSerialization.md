@@ -44,6 +44,26 @@ If serialization requires additional configuration or requires differences based
 
 ### How It Works
 
+Your class essentially looks like this:
+
+```ruby
+class Song
+  def as_json(options = nil)
+    serializable_hash(options)
+  end
+
+  def serializable_hash(options = nil)
+    attributes # see note below
+  end
+
+  def to_json(options = nil)
+    as_json(options)
+  end
+end
+```
+
+**NOTE:** I am simplifying the actual implementation for easier explanation, please refer to the documentation for [`serializable_hash`](http://api.rubyonrails.org/classes/ActiveModel/Serialization.html#method-i-serializable_hash) and [`as_json`](http://api.rubyonrails.org/classes/ActiveModel/Serializers/JSON.html#method-i-as_json) further understanding.
+
 ### Implementing It
 
 Begin by including `ActiveModel::Serialization` into your class. If only JSON is required, you could just include `ActiveModel::Serializers::JSON`.
