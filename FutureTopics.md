@@ -1,5 +1,6 @@
 ## Concepts
 
+* DataObject
 * OpenClosedPrinciple
 * SingleResponsibilityPrinciple
 
