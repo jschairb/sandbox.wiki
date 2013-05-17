@@ -100,4 +100,6 @@ That's a topic for another day, perhaps.
 
 ## Further Reading
 
+* [GoF - Flyweight](http://en.wikipedia.org/wiki/Flyweight_pattern)
+* [GoF - Memento](http://en.wikipedia.org/wiki/Memento_pattern)
 * [Railscasts: Active Model Serializers](http://railscasts.com/episodes/409-active-model-serializers)
