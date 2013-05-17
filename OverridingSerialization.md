@@ -68,7 +68,7 @@ end
 
 ### Implementing It
 
-Begin by including `ActiveModel::Serialization` into your class. For JSON representations, also include `ActiveModel::Serializers::JSON`.
+Begin by including `ActiveModel::Serialization` into your class. For JSON representations, also include `ActiveModel::Serializers::JSON`. This adds the methods `#as_json`, `#from_json`, `#serializable_hash`, and `#to_json` to the class.
 
 ```ruby
 class Song
@@ -77,4 +77,27 @@ class Song
 end
 ```
 
+By default, `#serializable_hash` looks for a method called `#attributes` that returns a hash it can manipulate for it's representation. Create this method all fields you think are "valid" attributes or might want to display.
+
+```ruby
+class Song
+  include ActiveModel::Serialization
+  include ActiveModel::Serializers::JSON
+
+  def attributes
+    { album: album, artist: artist, title: title }
+  end
+end
+```
+
+You now have a fully serializable class that accepts all the options that `#serializable_hash` accepts, such as `:except`, `:methods`, `:only`. Unless you have an `ActiveRecord`/`Mongoid`-derived class, it's unlikely the `:include` option will work.
+
 ### Overriding It
+
+### Adding Another Serializer
+
+That's a topic for another day, perhaps.
+
+## Further Reading
+
+* [Railscasts: Active Model Serializers](http://railscasts.com/episodes/409-active-model-serializers)
