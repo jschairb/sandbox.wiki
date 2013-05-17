@@ -105,10 +105,15 @@ This approach gives you the ability to always override your changes, if necessar
 
 ### Adding Another Serializer
 
-That's a topic for another day, perhaps.
+That's a topic for another day, perhaps. [Abusing ActiveModel Serializers for HAL](http://blog.oestrich.org/2012/10/abusing-active-model-serializers-for-hal/)
+
+## An Alternate Approach
+
+If the logic for generating a representation is sufficiently complex, you might want to consider using an additional library such as [`JBuilder`](https://github.com/rails/jbuilder) or [`RABL`](https://github.com/nesquena/rabl).
 
 ## Further Reading
 
+* [Better Serialization, Less as_json](http://robots.thoughtbot.com/post/36676073713/better-serialization-less-as-json)
 * [GoF - Flyweight](http://en.wikipedia.org/wiki/Flyweight_pattern)
 * [GoF - Memento](http://en.wikipedia.org/wiki/Memento_pattern)
 * [Railscasts: Active Model Serializers](http://railscasts.com/episodes/409-active-model-serializers)
