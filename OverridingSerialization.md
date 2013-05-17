@@ -66,11 +66,12 @@ end
 
 ### Implementing It
 
-Begin by including `ActiveModel::Serialization` into your class. If only JSON is required, you could just include `ActiveModel::Serializers::JSON`.
+Begin by including `ActiveModel::Serialization` into your class. For JSON representations, also include `ActiveModel::Serializers::JSON`.
 
 ```ruby
 class Song
   include ActiveModel::Serialization
+  include ActiveModel::Serializers::JSON
 end
 ```
 
