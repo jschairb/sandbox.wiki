@@ -1,3 +1,5 @@
+**WIP**
+
 ## Situation
 
 The default serialization methods on a Ruby object do not include the proper attributes/methods. These objects are normally returned as resource representations in an API. `ActiveModel`-derived classes have "built-in" functionality to be easily overridden. Sometimes this functionality needs to be added from scratch.
