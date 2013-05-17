@@ -4,7 +4,7 @@ The default serialization methods on a Ruby object do not include the proper att
 
 [[OverridingSerialization]] is a technique that uses [[EmulateEstablishedInterfaces]] to provide `to_format` type behavior for Ruby objects.
 
-**NOTE:** For the purpose of this entry `to_format` represents the call to which desired format is required, `to_json` or `to_xml`, for example.
+**NOTE:** For the purpose of this entry `to_format` represents the call to which desired format is required, `to_json` or `to_xml`, for example. Also, I'm preferring to show examples as JSON, but the code should be the same for any format.
 
 ## Adding Simple Format Serialization
 
@@ -38,4 +38,20 @@ end
 
 This is a pretty reliable but isn't a good choice where there needs to be different attributes based upon the context which the `to_format` is called.  Additionally, adding new formats requires a new method for each object that serializes itself, although you could metaprogram the additional formats. If you're going to add a new format, ensure that the `to_format` method gets written on `Hash`.
 
+## ActiveModel::Serialization
 
+If serialization requires additional configuration or requires differences based upon context, there is an existing library that can accomplish this: (`ActiveModel::Serialization`)[http://api.rubyonrails.org/classes/ActiveModel/Serialization.html]. A standalone version has been extracted to (`rails-api/active_model_serializers`)[https://github.com/rails-api/active_model_serializers].
+
+### How It Works
+
+### Implementing It
+
+Begin by including `ActiveModel::Serialization` into your class. If only JSON is required, you could just include `ActiveModel::Serializers::JSON`.
+
+```ruby
+class Song
+  include ActiveModel::Serialization
+end
+```
+
+### Overriding It

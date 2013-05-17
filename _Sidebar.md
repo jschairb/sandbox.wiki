@@ -13,3 +13,4 @@
 **Techniques**
 
 * [[HaltingExecutionLoops]]
+* [[OverridingSerialization]]
