@@ -13,6 +13,7 @@
 
 * ConventionOverConfiguration
 * MaintainFrameworkAgnosticism
+* PreferCompositionOverInheritance
 * PreferGeneralityOverSpecificity
 * SegregateImportantThings
 
