@@ -1,5 +1,3 @@
-**WIP**
-
 ## Situation
 
 The default serialization methods on a Ruby object do not include the proper attributes/methods. These objects are normally returned as resource representations in an API. `ActiveModel`-derived classes have "built-in" functionality to be easily overridden. Sometimes this functionality needs to be added from scratch.
@@ -68,11 +66,10 @@ end
 
 ### Implementing It
 
-Begin by including `ActiveModel::Serialization` into your class. For JSON representations, also include `ActiveModel::Serializers::JSON`. This adds the methods `#as_json`, `#from_json`, `#serializable_hash`, and `#to_json` to the class.
+For JSON representations, also include `ActiveModel::Serializers::JSON`. This adds the methods `#as_json`, `#from_json`, `#serializable_hash`, and `#to_json` to the class. Include `ActiveModel::Serializers::Xml` for XML.
 
 ```ruby
 class Song
-  include ActiveModel::Serialization
   include ActiveModel::Serializers::JSON
 end
 ```
@@ -81,7 +78,6 @@ By default, `#serializable_hash` looks for a method called `#attributes` that re
 
 ```ruby
 class Song
-  include ActiveModel::Serialization
   include ActiveModel::Serializers::JSON
 
   def attributes
@@ -93,6 +89,19 @@ end
 You now have a fully serializable class that accepts all the options that `#serializable_hash` accepts, such as `:except`, `:methods`, `:only`. Unless you have an `ActiveRecord`/`Mongoid`-derived class, it's unlikely the `:include` option will work.
 
 ### Overriding It
+
+If you want to change the behavior for all representations, you can manipulate the options sent to `#serializable_hash` by redefining it and pass them to `super`.
+
+```ruby
+class Song
+  def serializable_hash(options = {})
+    default_options = { root: false }
+    super(default_options.merge(options))
+  end
+end
+```
+
+This approach gives you the ability to always override your changes, if necessary. If you were only interested in modifying the JSON representation, you can do the same thing to `#as_json`.
 
 ### Adding Another Serializer
 
