@@ -40,7 +40,7 @@ This is a pretty reliable but isn't a good choice where there needs to be differ
 
 ## ActiveModel::Serialization
 
-If serialization requires additional configuration or requires differences based upon context, there is an existing library that can accomplish this: (`ActiveModel::Serialization`)[http://api.rubyonrails.org/classes/ActiveModel/Serialization.html]. A standalone version has been extracted to (`rails-api/active_model_serializers`)[https://github.com/rails-api/active_model_serializers].
+If serialization requires additional configuration or requires differences based upon context, there is an existing library that can accomplish this: [`ActiveModel::Serialization`](http://api.rubyonrails.org/classes/ActiveModel/Serialization.html). A standalone version has been extracted to [`rails-api/active_model_serializers`](https://github.com/rails-api/active_model_serializers).
 
 ### How It Works
 
