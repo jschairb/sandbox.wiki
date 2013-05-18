@@ -94,14 +94,15 @@ If you want to change the behavior for all representations, you can manipulate t
 
 ```ruby
 class Song
-  def serializable_hash(options = {})
+  def serializable_hash(options = nil)
+    options         ||= {}
     default_options = { root: false }
     super(default_options.merge(options))
   end
 end
 ```
 
-This approach gives you the ability to always override your changes, if necessary. If you were only interested in modifying the JSON representation, you can do the same thing to `#as_json`.
+This approach gives you the ability to always override your changes, if necessary. If you were only interested in modifying the JSON representation, you can do the same thing to `#as_json`. *NOTE*: The default value for the `options` argument must be nil as that is the value that is passed down from the stack.
 
 ### Adding Another Serializer
 
