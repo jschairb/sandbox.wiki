@@ -8,7 +8,7 @@ Keep method arity size less than 4. Once a method has 4 parameters, it's a good 
 
 ## Testing
 
-Only stub methods on the object under test, even if that requires you to make a delegation method.
+Only stub methods on the object under test, even if that requires you to make a delegation method. This encourages better design by making it harder to mock/stub large amounts of messages.
 
 ***
 
