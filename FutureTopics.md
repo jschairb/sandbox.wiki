@@ -23,5 +23,6 @@
 * ClassMethodMacros
 * EmulateEstablishedInterfaces (to_json, attributes)
 * InvalidatingCache based on another value
+* PassedCollaborators
 * StranglerApplication
 * WrappingPrimitiveTypes
