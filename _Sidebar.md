@@ -12,6 +12,7 @@
 
 **Miscellaneous**
 
+* [[BeneficialBits]]
 * [[EssentialReading]]
 * [[FutureTopics]]
 
