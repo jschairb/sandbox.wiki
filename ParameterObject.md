@@ -10,8 +10,9 @@ Given this initial implementation:
 class FeatureTogglingCommand
   attr_accessor :device, :enabled, :feature, :logger, :runner
 
-  DEFAULT_LOGGER = Logger.new(STDOUT)
-  DEFAULT_RUNNER = ShellRunner
+  COMMAND_TEMPLATE = %q{/usr/bin/features toggle -d %{device} -f %{feature} -e %{enabled} }
+  DEFAULT_LOGGER   = Logger.new(STDOUT)
+  DEFAULT_RUNNER   = ShellRunner
 
   def initialize(device, feature, enabled, logger = DEFAULT_LOGGER, runner = DEFAULT_RUNNER)
     self.device  = device
