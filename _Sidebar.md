@@ -12,6 +12,7 @@
 
 **Miscellaneous**
 
+* [[EssentialReading]]
 * [[FutureTopics]]
 
 **Techniques**
