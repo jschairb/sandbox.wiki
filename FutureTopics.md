@@ -12,6 +12,7 @@
 ## Guidelines
 
 * ConventionOverConfiguration
+* DecoupleElements
 * MaintainFrameworkAgnosticism
 * PreferCompositionOverInheritance
 * PreferGeneralityOverSpecificity
