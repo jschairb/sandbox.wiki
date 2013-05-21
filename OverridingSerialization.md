@@ -83,10 +83,12 @@ class Song
   include ActiveModel::Serializers::JSON
 
   def attributes
-    { album: album, artist: artist, title: title }
+    { "album" => album, "artist" => artist, "title" => title }
   end
 end
 ```
+
+**The `attributes` keys MUST be strings for consistency sake.**
 
 You now have a fully serializable class that accepts all the options that `#serializable_hash` accepts, such as `:except`, `:methods`, `:only`. Unless you have an `ActiveRecord`/`Mongoid`-derived class, it's unlikely the `:include` option will work.
 
