@@ -8,6 +8,8 @@ Keep method arity size less than 4. Once a method has 4 parameters, it's a good 
 
 For the names of things used the noun form of a word. For example, a `#result` field should be `error`, `failure`, and `success`, not `errored`, `failed`, and `succeeded`.
 
+***
+
 ## Testing
 
 Only stub methods on the object under test, even if that requires you to make a delegation method. This encourages better design by making it harder to mock/stub large amounts of messages.
