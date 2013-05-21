@@ -27,7 +27,7 @@ To add a JSON format for this object, collect the necessary attributes in an `at
 ```ruby
 class Song
   def attributes
-    { album: album, artist: artist, title: title }
+    { "album" => album, "artist" => artist, "title" => title }
   end
 
   def to_json
@@ -35,6 +35,8 @@ class Song
   end
 end
 ```
+
+**The `attributes` keys MUST be strings for consistency sake.**
 
 This is a pretty reliable but isn't a good choice where there needs to be different attributes based upon the context which the `to_format` is called.  Additionally, adding new formats requires a new method for each object that serializes itself, although you could metaprogram the additional formats. If you're going to add a new format, ensure that the `to_format` method gets written on `Hash`.
 
