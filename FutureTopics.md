@@ -6,7 +6,6 @@
 
 ## Elements
 
-* Transcript
 * Observer
 
 ## Guidelines
