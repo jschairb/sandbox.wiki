@@ -16,3 +16,6 @@ Only stub methods on the object under test, even if that requires you to make a 
 
 ***
 
+Accessing constants in a test is an anti-pattern that exposes too much implementation. Wrap all constants in class methods for access.
+
+***
