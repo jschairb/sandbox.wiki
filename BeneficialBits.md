@@ -19,3 +19,21 @@ Only stub methods on the object under test, even if that requires you to make a 
 Accessing constants in a test is an anti-pattern that exposes too much implementation. Wrap all constants in class methods for access.
 
 ***
+
+When spec'ing messages that have branches, the top level of the `describe` block should only cover the items that are identical between both branches. Provide a separate `context` for each branch.
+
+```ruby
+describe "#execute!" do 
+  it "executes the command" 
+
+  context "when the result is successful" do 
+    it "returns the result"
+  end
+
+  context "when the result is unsuccessful" do 
+    it "raises an error"
+  end
+end
+```
+
+***
