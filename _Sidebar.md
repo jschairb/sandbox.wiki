@@ -1,6 +1,7 @@
 **Concepts**
 
 * [[BlocksProcsLambdas]]
+* [[WalkingSkeleton]]
 
 **Elements**
 
