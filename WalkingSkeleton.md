@@ -8,6 +8,7 @@ Additionally, it provides the benefit of early demonstration of success. It also
 
 ## Related
 
+* [Avoiding Iteration 0 - George Dinwiddie](http://blog.gdinwiddie.com/2011/05/25/avoiding-iteration-zero/)
 * [Incremental Rearchitecture - Alistair Cockburn wiki](http://alistair.cockburn.us/Incremental+Rearchitecture)
 
 ## Further Reading
