@@ -2,7 +2,10 @@
 
 This technique is probably more useful for dynamic situations.
 
-
+```ruby
+class Server < Struct.new(:hostname, :ip_address)
+end
+```
 
 ## Further Reading
 

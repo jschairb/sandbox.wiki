@@ -21,6 +21,7 @@
 
 **Techniques**
 
+* [[BuildingObjects]]
 * [[GettingStarted]]
 * [[HaltingExecutionLoops]]
 * [[OverridingSerialization]]
