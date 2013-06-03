@@ -1,6 +1,6 @@
 ## Quotes
 
-> "Coding is where our design guesses are tested." pg. 2
+> "Coding is where our design guesses are tested." _pg. 2_
 
 ## Further Reading
 
