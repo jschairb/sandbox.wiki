@@ -18,6 +18,7 @@
 * [[BeneficialBits]]
 * [[EssentialReading]]
 * [[FutureTopics]]
+* [[SmalltalkBestPracticePatterns]]
 
 **Techniques**
 
