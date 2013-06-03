@@ -1,4 +1,4 @@
-# Separate data from logic
+* Separate data from logic
 
 ## Further Reading
 

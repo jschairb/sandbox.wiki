@@ -12,6 +12,7 @@
 
 * [[AvoidExceptionsAsFlowControl]]
 * [[AvoidLargeRewrites]]
+* [[KeepClassesSmall]]
 
 **Miscellaneous**
 
