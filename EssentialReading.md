@@ -2,7 +2,7 @@ This page documents items I consider essential in my development as a successful
 
 ## Books
 
-* [Smalltalk Best Practice Patterns by Kent Beck](http://c2.com/cgi/wiki?SmalltalkBestPracticePatterns) see [[SmalltalkBestPracticePatterns]]
+* [Smalltalk Best Practice Patterns by Kent Beck](http://www.informit.com/store/smalltalk-best-practice-patterns-9780134769042) see [[SmalltalkBestPracticePatterns]]
 
 ## Articles, Essays, and Posts
 
