@@ -1,4 +1,4 @@
-A [WalkingSkeleton] is an extremely early end-to-end integration suite that covers the entirety of a process/subprocess. It should link all of the pieces together, but does not need to be "permanent". The purpose is two-fold: 1) kickstart TDD infrastructure and 2) determine roadblocks in deployment integration.
+A [[WalkingSkeleton]] is an extremely early end-to-end integration suite that covers the entirety of a process/subprocess. It should link all of the pieces together, but does not need to be "permanent". The purpose is two-fold: 1) kickstart TDD infrastructure and 2) determine roadblocks in deployment integration.
 
 Here's a definition from the originator:
 
