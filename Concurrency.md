@@ -12,9 +12,9 @@ Actor-based concurrency treats every element in the system as an actor. It was d
 * An actor can has a limited set of actors it can communicate with.
 * Actor communication is called message passing.
 
-The term "message passing" in Smalltalk was inspired by Alan Kay's work with Carl Hewitt in the 1970's. [0] Actors are the model of concurrency in Celluloid, Erlang, and Scala.
+The term "message passing" in Smalltalk was inspired by Alan Kay's work with Carl Hewitt in the 1970's. `[0]` Actors are the model of concurrency in Celluloid, Erlang, and Scala.
 
-`[0] - [ActorSystem - c2 wiki](http://c2.com/cgi/wiki?ActorSystem)`
+`[0]` - [ActorSystem - c2 wiki](http://c2.com/cgi/wiki?ActorSystem)
 
 ## Reactors
 
