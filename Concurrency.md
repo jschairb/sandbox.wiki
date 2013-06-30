@@ -28,11 +28,13 @@ Examples of reactors include: Twisted (Python), node.js, EventMachine
 
 ### Fibers
 
-A reaction to the increased complexity of "callback spaghetti" is the idea of Ruby's fibers.
+A reaction to the increased complexity of "callback spaghetti" is the idea of Ruby fibers.
 
 ## Further Reading
 
 * [Actor Model - wikipedia](https://en.wikipedia.org/wiki/Actor_model)
 * [Celluloid](http://celluloid.io/)
 * [Event Machine](https://github.com/eventmachine/eventmachine) also see [[EventMachine]]
+* [Fibers & Cooperative Scheduling in Ruby igvita.com](http://www.igvita.com/2009/05/13/fibers-cooperative-scheduling-in-ruby/)
 * [Reactor Pattern - wikipedia](http://en.wikipedia.org/wiki/Reactor_pattern)
+* [Untangling Evented Code With Ruby Fibers - igvita.com](http://www.igvita.com/2010/03/22/untangling-evented-code-with-ruby-fibers/)
