@@ -1,1 +1,0 @@
-This book was recommended to me by Wim Guerden in 2005 when I first began programming in Ruby. It is part style guide, part patterns and there is a lot of exceptional advice in it. I don't think it's a stretch to say that [[SmalltalkBestPracticePatterns]] was influenced by this.
