@@ -16,3 +16,4 @@ Additionally, it provides the benefit of early demonstration of success. It also
 * [Discussion & Implementation of a Walking Skeleton - Stephan Schwab](http://blog.stephan-schwab.com/acceptance-test-driven-development/)
 * [Walking Skeleton - c2 wiki](http://c2.com/cgi/wiki?WalkingSkeleton)
 * [Walking Skeleton - Alistair Cockburn's wiki](http://alistair.cockburn.us/Walking+skeleton)
+* [When Skeletons Walk - blog post describing an implementation](http://blog.solutionset.com/2012/10/10/when-skeletons-walk/)
