@@ -12,6 +12,10 @@ How a thing is done to complete a task (which could be a policy). The principle 
 
 What a thing needs to do. A policy is intended to be a bit more dynamic as the it has a higher rate of churn.
 
+## Random Thoughts
+
+* The Decorator pattern simply implements a policy around how a class should be used.
+
 ## Further Reading
 
 * [Policy vs. Mechanism](https://sites.google.com/site/mylokesh/policyvsmechanism)
