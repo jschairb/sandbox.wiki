@@ -1,4 +1,4 @@
-[[SeparationOfMechanismAndPolicy]] is a concept that makes a distinction between things that decide how work is done and things that decide what work there is to do. The term is most familiarly used as part of "The Art of Unix Programming". It is commonly used to describe designs of operating systems.
+[[SeparationOfMechanismAndPolicy]] is a concept that provides flexibility to systems by making a distinction between things that implement **how** work is done and things that implement **what** work there is to do. The term is most familiarly used as part of "The Art of Unix Programming". It is commonly used to describe designs of operating systems.
 
 A significant benefit to this approach is the separation of things that change differently. The effect of this separation is allows for different policies to use the same mechanisms. Additionally, new policies can be conceived and tested without impacting existing ones, which reduces risk.
 
