@@ -3,6 +3,7 @@
 * [[BlocksProcsLambdas]]
 * [[Concurrency]]
 * [[HexagonalArchitecture]]
+* [[SeparationOfMechanismAndPolicy]]
 * [[WalkingSkeleton]]
 
 **Elements**
