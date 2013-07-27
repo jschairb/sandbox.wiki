@@ -9,3 +9,4 @@ Hexagonal Architecture is an architecture defined by establishing a perimeter ar
 ## Further Reading
 
 * [HexagonalArchitecture - Alistair Cockburn](http://alistair.cockburn.us/Hexagonal+architecture)
+* [the middle hexagon should be independent of the adapters](http://silkandspinach.net/2005/03/22/the-middle-hexagon-should-be-independent-of-the-adapters/)
