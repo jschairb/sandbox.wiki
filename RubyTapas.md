@@ -34,7 +34,7 @@ Operation.logger = Logger.new(STDOUT)
 
 ***
 
-### 038 Caller-Specified Callback
+## 038 Caller-Specified Callback
 
 A technique for allowing the caller to specify behavior within a method. 
 
