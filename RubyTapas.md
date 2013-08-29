@@ -1,6 +1,29 @@
 ## 121 Testing Blocks
 
+Given the implementation for [Episode 38](https://github.com/jschairb/sandbox/wiki/RubyTapas#038-caller-specified-callback).
 
+```ruby
+it "yields an error" do 
+  yielded = :unyielded
+  do_request(method, uri, nil) do |error|
+    yielded = error
+  end
+  expect(yielded).to be_a(CustomError)
+end
+```
+
+This also works if it yields multiple items
+
+```ruby
+let(:my_hash) { { foo: :bar } }
+it "yields the key and value" do 
+  yielded = []
+  my_hash.each do |key, value|
+    yielded << [key, value]
+  end
+  expect(yielded).to include([:foo, :bar])
+end
+```
 
 ***
 
