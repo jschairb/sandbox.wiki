@@ -1,3 +1,23 @@
+## 122 Testing Blocks With RSpec
+
+There are some special matchers for yielding blocks in RSpec. The most simple:
+
+```ruby
+class Operation
+  def perform(device, &block)
+    yield
+  end
+end
+
+it "yields control to a block" do 
+  expect { |probe| 
+    operation.perform(device, &probe)
+  }.to yield_control
+end
+```
+
+You can specify what is yielded by using `#yield_with_args`. Additionally, if you want to ensure that multiple items are yielded you can use `#yield_successive_args`.
+
 ## 121 Testing Blocks
 
 Given the implementation for [Episode 38](https://github.com/jschairb/sandbox/wiki/RubyTapas#038-caller-specified-callback).
