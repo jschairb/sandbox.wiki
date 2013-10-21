@@ -15,3 +15,11 @@ find **/*.rb | xargs sed -i '' 's/Goliath.env/ENVIRONMENT/'
 ```text
 find . -type f -size +XXXk -exec ls -lh {} \; | awk '{ print $9 ": " $5 }' 
 ```
+
+## Ubuntu
+
+### List All Installed Packages
+
+```text
+aptitude search '~i'
+```
