@@ -1,3 +1,7 @@
+## 132 Rake Pathmap
+
+(`Rake#pathmap` docs)[http://www.ruby-doc.org/stdlib-1.9.3/libdoc/rake/rdoc/String.html]
+
 ## 131 Rake Rules
 
 The Rake rule for building files is that if the target file is newer than all it's dependencies, it is not built.
