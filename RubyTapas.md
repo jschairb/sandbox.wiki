@@ -33,7 +33,7 @@ Jim Weirich mentioned in the comments that he would normally just loop over the 
 ```ruby
 %w(.md .markdown).each do |ext|
   rule ".html" => ext do |t|
-    "md_to_html #{t.name} #{t.source}
+    "md_to_html #{t.name} #{t.source}"
   end
 end
 ```
