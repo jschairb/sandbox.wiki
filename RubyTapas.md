@@ -1,3 +1,43 @@
+## 131 Rake Rules
+
+The Rake rule for building files is that if the target file is newer than all it's dependencies, it is not built.
+
+Invoke `rake -P` will cause Rake to spit out it's list of prerequisites. You can get further diagnostic information by turning on Rake's `trace-rules` option. You can also set it via `rake --rules`.
+
+```ruby
+Rake.application.options.trace_rules = true
+```
+
+In order to prevent ourselves from having to redefine rules for each type of mapping, we can make a general rule.
+
+```ruby
+SOURCE_FILES = Rake::FileList.new("**/*.md", "**/.markdown") do |files|
+  files.exclude("~*")
+  files.exclude(/^tmp\//)
+  files.exclude do |f|
+    `git ls-files #{f}`.empty?
+  end
+end
+
+rule ".html" => ->(f) { source_for_html(f) } do |t|
+  sh "md_to_html #{t.name} #{t.source}"
+end
+
+def source_for_html(html_file)
+  SOURCE_FILES.detect { |f| f.ext == html_file.ext }
+end
+```
+
+Jim Weirich mentioned in the comments that he would normally just loop over the rule generation, which is something I think I prefer.
+
+```ruby
+%w(.md .markdown).each do |ext|
+  rule ".html" => ext do |t|
+    "md_to_html #{t.name} #{t.source}
+  end
+end
+```
+
 ## 130 Rake File Lists
 
 File Lists are flexible because you can pass patterns of files to include and files to exclude.
