@@ -1,6 +1,6 @@
 ## 132 Rake Pathmap
 
-(`Rake#pathmap` docs)[http://www.ruby-doc.org/stdlib-1.9.3/libdoc/rake/rdoc/String.html]
+[`Rake#pathmap` docs](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/rake/rdoc/String.html)
 
 ## 131 Rake Rules
 
