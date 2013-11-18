@@ -1,3 +1,18 @@
+## 134 Rake Clean
+
+Rake has a library to specifically clean generated files and directories.
+
+```ruby
+require 'rake/clean'
+
+CLEAN # FileList of generated files
+CLEAN.include(SOURCE_FILES.ext(".html"))
+
+CLOBBER # FileList of final product files
+# CLOBBER also runs CLEAN
+CLOBBER.include("book.mobi")
+```
+
 ## 133 Rake File Operations
 
 `directory` task in rake will ensure a directory exists before running a task. Add the directory task as a dependency for another task. You can also ensure subdirectories are created by using `mkdir_p`.
