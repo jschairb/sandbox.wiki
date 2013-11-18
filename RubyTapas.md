@@ -1,3 +1,23 @@
+## 148 Rake Invoke
+
+You can call a Rake application from an external ruby application. 
+
+```ruby
+require 'rake'
+Rake.application.init
+Rake.application.load_rakefile # looks in cwd
+Rake::Task["hello"].invoke # will not run again if cmode hasn't changed.
+
+# To run a task a 2nd time
+Rake::Task["hello"].invoke
+Rake::Task["hello"].reenable
+Rake::Task["hello"].invoke
+
+# To load a Rakefile from somewhere else
+Rake.load_rakefile("./Rakefile")
+Rake::Task["ns:hello"].invoke
+```
+
 ## 135 Rake Multitask
 
 Rake has a simple mechanism for running items in parallel that is dead simple. Change `task` to `multitask`. `rake -j` allows you to set the number of threads you want to use. `rake -m` allows you to run items as multitask without changing the tasks.
