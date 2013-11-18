@@ -1,5 +1,22 @@
 ## 132 Rake Pathmap
 
+Using pathmap, we can modify lists of paths to new paths. For example, we could change the load path for ruby.
+
+```ruby
+load_paths = FileList["mylibs", "yourlibs", "ourlibs"]
+ruby_args  = load_paths.pathmap("-I%p")
+# => ["-Imylibs", "-Iyourlibs", "-Iourlibs"]
+```
+
+Assume all source files are under a `src` directory and we want to generate the files to the `output` directory.
+
+```ruby
+source_files = Rake::fileList.new("sources/**/*.md")
+output_files = source_files.pathmap("%{^src/,output/}X.html")
+# ensure all the directories are created
+sh "mkdir -p #{f.pathmap('%d')}"
+```
+
 [`Rake#pathmap` docs](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/rake/rdoc/String.html)
 
 ## 131 Rake Rules
