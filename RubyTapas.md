@@ -1,3 +1,33 @@
+## 129 Rake
+
+Rake is super useful for declaring file dependencies. In the example below, the `file` method declares that the `html_file` is dependent upon the `md_file`. Provide a block that acts as "make" instructions.
+
+```ruby
+%w(file1.md file2.md).each do |md_file|
+  html_file = File.basename(md_file, ".md") + ".html"
+  file html_file => md_file do
+      sh "md_to_html #{md_file} #{html_file}
+  end
+end
+```
+
+This can now be invoked via `rake file1.html`. If the modification time hasn't changed, no action is taken. We can take this a step further by making a default task.
+
+```ruby
+task :default => :html
+task :html => %w(file1.html file2.html)
+```
+
+We can remove a lot of duplication by teaching rake how to generate the HTML file.
+
+```ruby
+rule ".html" => ".md" do |t|
+  sh "md_to_html #{t.name} #{t.source}"
+end
+```
+
+There is some filename matching logic that makes Rake intelligent enough to know if it's given an HTML file it should look for the corresponding Markdown file.
+
 ## 122 Testing Blocks With RSpec
 
 There are some special matchers for yielding blocks in RSpec. The most simple:
