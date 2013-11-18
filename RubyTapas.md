@@ -6,7 +6,7 @@ You can call a Rake application from an external ruby application.
 require 'rake'
 Rake.application.init
 Rake.application.load_rakefile # looks in cwd
-Rake::Task["hello"].invoke # will not run again if cmode hasn't changed.
+Rake::Task["hello"].invoke # will not run again if ctime hasn't changed.
 
 # To run a task a 2nd time
 Rake::Task["hello"].invoke
