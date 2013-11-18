@@ -1,3 +1,25 @@
+## 135 Rake Multitask
+
+Rake has a simple mechanism for running items in parallel that is dead simple. Change `task` to `multitask`. `rake -j` allows you to set the number of threads you want to use. `rake -m` allows you to run items as multitask without changing the tasks.
+
+```ruby
+require 'rake/clean'
+
+task :default => :highlights
+
+LISTINGS   = FileList["listings/*"]
+HIGHLIGHTS = LISTINGS.ext(".html")
+CLEAN.include(HIGHLIGHTS)
+
+multitask :highlights => HIGHLIGHTS
+
+rule ".html" => ->(f){ FileList[f.ext(".*")].first } do |t|
+  sh "pygmentize -o ${t.name} #{t.source}"
+end
+```
+
+For example I think you could do this to start up processes.
+
 ## 134 Rake Clean
 
 Rake has a library to specifically clean generated files and directories.
