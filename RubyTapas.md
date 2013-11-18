@@ -1,3 +1,26 @@
+## 133 Rake File Operations
+
+`directory` task in rake will ensure a directory exists before running a task. Add the directory task as a dependency for another task. You can also ensure subdirectories are created by using `mkdir_p`.
+
+```ruby
+directory "output"
+
+rule ".html" => [".md", "output"] do |t|
+  mkdir_p t.name.pathmap("%d")
+  "md_to_html #{t.name} #{t.source}"
+end
+```
+
+Cleaning up after a run is also important. This task will remove the directory before creating it on the next run.
+
+```ruby
+task :clean do 
+  rm_rf "output"
+end
+```
+
+[Ruby::FileUtils RDoc](http://ruby-doc.org/stdlib-1.9.3/libdoc/fileutils/rdoc/index.html)
+
 ## 132 Rake Pathmap
 
 Using pathmap, we can modify lists of paths to new paths. For example, we could change the load path for ruby.
