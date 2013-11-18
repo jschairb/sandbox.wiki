@@ -1,3 +1,39 @@
+## 130 Rake File Lists
+
+File Lists are flexible because you can pass patterns of files to include and files to exclude.
+
+```ruby
+markdown_files = Rake::FileList.new("**/*.md", "**/.markdown") do |files|
+  files.exclude("~*")
+  files.exclude(/^tmp\//)
+  files.exclude do |f|
+    `git ls-files #{f}`.empty?
+  end
+end
+```
+
+This can also be invoke using the shorthand method `Rake::FileList["*.md"]`. If you want to change the extension of the file list, use the `#ext` method.
+
+```ruby
+markdown_files.ext(".html")
+```
+
+To add this to the previous example:
+
+```ruby
+source_files = Rake::FileList.new("**/*.md", "**/*.markdown") do |files|
+  files.exclude("~*")
+  files.exclude(/^tmp\//)
+  files.exclude do |f|
+    `git ls-files #{f}`.empty
+  end
+end
+
+task :html => source_files.ext(".html")
+
+# Also duplicate the "html" => "md" rule for "html" => "markdown"
+```
+
 ## 129 Rake
 
 Rake is super useful for declaring file dependencies. In the example below, the `file` method declares that the `html_file` is dependent upon the `md_file`. Provide a block that acts as "make" instructions.
