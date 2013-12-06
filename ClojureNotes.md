@@ -1,8 +1,6 @@
 ## Language Basics
 
-### Data Structures
-
-#### Atom
+### Atom
 
 The most basic type of ref:
 
@@ -12,11 +10,24 @@ The most basic type of ref:
 (def visitors (atom #{}))
 ```
 
-#### Set
+### Ref
 
-`#{}`
+#### To see a ref
 
-## REPL
+```clojure
+(deref users)
+@users
+```
+
+### Set
+
+Like an array.
+
+```clojure
+#{}
+```
+
+### REPL
 
 * `*1`, `*2`, & `*3` - the results of the last 3 expressions
 * `*e` - holds the last exception
