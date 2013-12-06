@@ -1,0 +1,28 @@
+## Language Basics
+
+### Data Structures
+
+#### Atom
+
+The most basic type of ref:
+
+```clojure
+(atom initial-state)
+(def symbol initial-value)
+(def visitors (atom #{}))
+```
+
+#### Set
+
+`#{}`
+
+## REPL
+
+* `*1`, `*2`, & `*3` - the results of the last 3 expressions
+* `*e` - holds the last exception
+* `pst` - prints the stacktrace
+* `load-file` - loads a file in repl, can be relative or absolute path
+
+## Resources
+
+* [Programming Clojure, 2nd ed.](http://pragprog.com/book/shcloj2/programming-clojure)
