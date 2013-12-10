@@ -36,4 +36,5 @@ Like an array.
 
 ## Resources
 
+* [Maintaining State In Clojure](https://github.com/oubiwann/maintaining-state-in-clojure)
 * [Programming Clojure, 2nd ed.](http://pragprog.com/book/shcloj2/programming-clojure)
