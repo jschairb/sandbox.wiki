@@ -20,3 +20,15 @@ This is for Ubuntu. See [directions](http://docs.saltstack.com/topics/tutorials/
 * `service salt-master start`
 * `service salt-minion start`
 
+## Idioms
+
+### Restart service when file changes
+
+```yaml
+salt-minion:
+  service:
+    - running
+    - watch:
+      - file: /etc/salt/minion
+```
+
