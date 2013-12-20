@@ -36,3 +36,11 @@ salt-minion:
       - file: /etc/salt/minion
 ```
 
+### Getting pillar data
+
+Use `salt['pillar.get']('key1:key2:key3', 'default_value')` to dive into multi-level dicts.
+
+```text
+{{ salt['pillar.get']('salt-master:host', 'master') }}
+```
+
