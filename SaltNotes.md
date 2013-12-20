@@ -20,6 +20,10 @@ This is for Ubuntu. See [directions](http://docs.saltstack.com/topics/tutorials/
 * `service salt-master start`
 * `service salt-minion start`
 
+### Viewing Pillar Items
+
+* `salt '*' pillar.items`
+
 ## Idioms
 
 ### Restart service when file changes
