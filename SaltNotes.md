@@ -2,6 +2,13 @@ Notes, hints, allegations of using Salt.
 
 ## Commands
 
+### Bootstrapping
+
+See [saltstack/saltbootstrap](https://github.com/saltstack/salt-bootstrap) for more information.
+
+* `curl -L http://bootstrap.saltstack.org | sh -s -- -M git v0.17.0`
+* `curl -L http://bootstrap.saltstack.org | sh -s -- -h`
+
 ### Running It All
 
 * `salt '*' state.highstate`
