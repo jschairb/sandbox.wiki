@@ -15,4 +15,8 @@ class StatusBar(Frame):
     def clear(self):
         self.label.config(text="")
         self.label.update_idletasks()
+
+
+status = StatusBar(root)
+status.pack(side=BOTTOM, fill=X)
 ```
