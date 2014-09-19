@@ -14,6 +14,7 @@ Giving new person additional privileges:
 
 * [ChanServ Commands](http://www.geekshed.net/commands/chanserv/)
 * [Modes](https://freenode.net/using_the_network.shtml#modes)
+* [Op Guide](http://www.irchelp.org/irchelp/opguide.html)
 * [Set Up A Private Channel](https://botbot.me/how-to-setup-irc-channel/)
 * [Why ChanServ Won't Leave](https://freenode.net/faq.shtml#csinhabit)
 
