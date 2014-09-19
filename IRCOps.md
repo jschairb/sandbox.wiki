@@ -12,6 +12,7 @@ Giving new person additional privileges:
 /msg ChanServ flags #channelname <nickofperson> +voAti
 ```
 
+* [ChanServ Commands](http://www.geekshed.net/commands/chanserv/)
 * [Modes](https://freenode.net/using_the_network.shtml#modes)
 * [Set Up A Private Channel](https://botbot.me/how-to-setup-irc-channel/)
 * [Why ChanServ Won't Leave](https://freenode.net/faq.shtml#csinhabit)
