@@ -27,6 +27,7 @@ Create a namespace based on your Github account name. For example, mine is `src/
 ## Resources
 
 * [GoLang.org](http://golang.org/)
+* [Go By Example](https://gobyexample.com/)
 * [Go in Production](http://peter.bourgon.org/go-in-production/)
 * [Go Style Guide](https://github.com/golang/go/wiki/CodeReviewComments)
 * [How To Write Go Code](https://golang.org/doc/code.html)
