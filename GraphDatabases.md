@@ -13,9 +13,15 @@ A *node* can have *properties*. A *relationship* can have *properties*. A *label
 
 * Relationships always have a direction
 * Relationships always have a type
+* Relationships always have a start node
+* Relationships always have an end node
 * Relationships form patterns of data
 * Relationships are data records
 * Relationships can contain properties
+
+Most often, relationships have quantitative properties, like weight, rating, strength, or distance. Even though they are directed, *relationships can be navigated regardless of direction*.
+
+The only rule: *no broken links*. You cannot delete a node without also deleting the relationships it's a member of.
 
 ## Modeling With Graphs
 
