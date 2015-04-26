@@ -26,8 +26,10 @@ This is a command driven web-based client. Use it for running ad-hoc graph queri
 * `:help`
 * edit multi-line with `<shift-enter>`
 * execute a query with `<ctrl-enter>`
-* `:play intro|concepts`
+* `:play start|intro|concepts|graphs`
 * `:clear`
+* `:play sysinfo` will get monitoring information
+* `:help history` will show the command history of the browser
 
 ## Cypher
 
@@ -81,3 +83,20 @@ WHERE ee.name = "Emil" RETURN ee, friends
 * `(ee:Person)` starts the pattern with a Person (qualified by `WHERE`)
 * `-[:KNOWS]-` matches "KNOWS" relationships in either direction
 * `(friends)` results bound to this variable
+
+Pattern matching can also make recommendations. For example, Johan is learning to surf, so he may want to find a new friend who already does:
+
+```text
+MATCH (js:Person)-[:KNOWS]-()-[:KNOWS]-(surfer)
+WHERE js.name = "Johan" AND surfer.hobby = "surfing"
+RETURN DISTINCT surfer
+```
+
+* `()` empty parens to ignore the nodes in-between
+* `DISTINCT` because more than one path will match the pattern
+* `surfer` will contain Allison, a friend of a friend who surfs
+
+## Resources
+
+* [Cypher Query Language](http://neo4j.com/docs/2.2.0/cypher-query-lang.html)
+* [Neo4j v2.2.0 Manual](http://neo4j.com/docs/2.2.0/)
