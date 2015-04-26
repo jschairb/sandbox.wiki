@@ -32,7 +32,18 @@ When transitioning from a relational model, use the following guidelines:
 
 The graph model will describe the relationship in more detail. The name of the relationship will already give an indication about it's nature. Additionally, in a graph model, the data can be normalized without sacrificing performance.
 
+1. Define a statement describing a connection between 2 entities.
+1. Identify each unique conceptual identity in the statement as a *node*.
+1. Extract *label* names by identifying the roles of each of the nodes.
+1. Connect the *nodes* with a *relationship* by describing their interactions.
+1. Draw the data model
+1. Start asking pertinent questions about your data to identify *properties* of the *node* or *relationship*.
+1. Create a simple dataset to validate your assumptions.
+1. Translate your questions in queries.
+
 Use labels to group nodes into sets. Queries can limit their scope by using these labels instead of searching the entire graph. After identifying the roles of the objects, extract the label names.
+
+[Neo4j Data Modeling Guide](http://neo4j.com/developer/guide-data-modeling/)
 
 ## Neo4j Browser
 
