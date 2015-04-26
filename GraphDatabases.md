@@ -1,3 +1,5 @@
+_This information relates specifically to Neo4j, YMMV for other graph dbs._
+
 A graph database has several types of data:
 
 1. *nodes* - graph data records
