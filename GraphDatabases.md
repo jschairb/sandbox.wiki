@@ -7,7 +7,7 @@ A graph database has several types of data:
 1. *properties* - named data values pairs for nodes or relationships
 1. *labels* - mechanism to group nodes together
 
-A *node* can have *properties*. A *relationship* can have *properties*. A *label* does not have any *properties*. Similar *nodes* can have different sets of *properties*. *Properties* can be strings, numbers, or booleans.
+A *node* can have *properties*. A *relationship* can have *properties*. A *label* does not have any *properties*. Similar *nodes* can have different sets of *properties*. *Properties* can be strings, numbers, or booleans. A *node* may have multiple *labels*.
 
 ## Relationships (property graph)
 
@@ -31,6 +31,8 @@ When transitioning from a relational model, use the following guidelines:
 * A table name is a *label*.
 
 The graph model will describe the relationship in more detail. The name of the relationship will already give an indication about it's nature. Additionally, in a graph model, the data can be normalized without sacrificing performance.
+
+Use labels to group nodes into sets. Queries can limit their scope by using these labels instead of searching the entire graph. After identifying the roles of the objects, extract the label names.
 
 ## Neo4j Browser
 
