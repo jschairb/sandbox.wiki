@@ -17,6 +17,15 @@ A *node* can have *properties*. A *relationship* can have *properties*. A *label
 * Relationships are data records
 * Relationships can contain properties
 
+## Modeling With Graphs
+
+When transitioning from a relational model, use the following guidelines:
+
+* A row is a *node*.
+* A table name is a *label*.
+
+The graph model will describe the relationship in more detail. The name of the relationship will already give an indication about it's nature. Additionally, in a graph model, the data can be normalized without sacrificing performance.
+
 ## Neo4j Browser
 
 This is a command driven web-based client. Use it for running ad-hoc graph queries or prototype a simply Neo4j-based application. You can export the any query results. It provides visualization mechanisms. It is built on top of the REST API.
