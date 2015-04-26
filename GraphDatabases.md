@@ -28,3 +28,56 @@ This is a command driven web-based client. Use it for running ad-hoc graph queri
 * execute a query with `<ctrl-enter>`
 * `:play intro|concepts`
 * `:clear`
+
+## Cypher
+
+A simple example to create a small social graph:
+
+```text
+CREATE (ee:Person { name: "Emil", from: "Sweden", klout: 99 })
+```
+
+* `CREATE` creates the data
+* `()` indicates a node
+* `ee:Person` a variable `ee` and label `Person` for the new node
+* `{}` add properties to the node
+
+A simple example to find the node representing Emil:
+
+```text
+MATCH (ee:Person) WHERE ee.name = "Emil" RETURN ee;
+```
+
+* `MATCH` specifies a pattern of nodes and relationships
+* `(ee:Person)` a single node pattern with label "Person" which will assign matches to the variable `ee`
+* `WHERE` constrains the results
+* `ee.name = "Emil"` compares the name property to the value "Emil"
+* `RETURN` used to request particular results
+
+You can create many nodes and relationships at the same time:
+
+```text
+MATCH (ee:Person) WHERE ee.name = "Emil"
+CREATE (js:Person { name: "Johan", from: "Sweden", learn: "surfing" }),
+(ir:Person { name: "Ian", from: "England", title: "author" }),
+(rvb:Person { name: "Rik", from: "Belgium", pet: "Orval" }),
+(ally:Person { name: "Allison", from: "California", hobby: "surfing" }),
+(ee)-[:KNOWS {since: 2001}]->(js),(ee)-[:KNOWS {rating: 5}]->(ir),
+(js)-[:KNOWS]->(ir),(js)-[:KNOWS]->(rvb),
+(ir)-[:KNOWS]->(js),(ir)-[:KNOWS]->(ally),
+(rvb)-[:KNOWS]->(ally)
+```
+
+### Pattern Matching
+
+A pattern can be used to find Emil's friends:
+
+```text
+MATCH (ee:Person)-[:KNOWS]-(friends)
+WHERE ee.name = "Emil" RETURN ee, friends
+```
+
+* `MATCH` describes the pattern from known nodes to found nodes
+* `(ee:Person)` starts the pattern with a Person (qualified by `WHERE`)
+* `-[:KNOWS]-` matches "KNOWS" relationships in either direction
+* `(friends)` results bound to this variable
