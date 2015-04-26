@@ -17,3 +17,14 @@ A *node* can have *properties*. A *relationship* can have *properties*. A *label
 * Relationships are data records
 * Relationships can contain properties
 
+## Neo4j Browser
+
+This is a command driven web-based client. Use it for running ad-hoc graph queries or prototype a simply Neo4j-based application. You can export the any query results. It provides visualization mechanisms. It is built on top of the REST API.
+
+### Editor
+
+* `:help`
+* edit multi-line with `<shift-enter>`
+* execute a query with `<ctrl-enter>`
+* `:play intro|concepts`
+* `:clear`
