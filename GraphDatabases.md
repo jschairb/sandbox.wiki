@@ -46,7 +46,9 @@ The graph model will describe the relationship in more detail. The name of the r
 
 Use labels to group nodes into sets. Queries can limit their scope by using these labels instead of searching the entire graph. After identifying the roles of the objects, extract the label names.
 
-When refactoring a graph database schema, the normal mechanism is just to add new nodes and relationships rather than add new properties to existing ones. The rationale is data safety, changing properties might introduce some variance in existing queries.
+When refactoring a graph database schema, the normal mechanism is just to add new *nodes* and *relationships* rather than add new *properties* to existing ones. The rationale is data safety, changing *properties* might introduce some variance in existing queries. Graph database are naturally additive. Always model for the questions you want answered and create new *nodes* and *relationships* that describe them.
+
+Avoid storing entities in *relationships*, rather keep the *properties* focused on _how_ the entities are related, rather than _what_ they are. Be careful about the nouns you use.
 
 [Neo4j Data Modeling Guide](http://neo4j.com/developer/guide-data-modeling/)
 [Modeling Trees with Neo4j](http://www.mail-archive.com/user@lists.neo4j.org/msg03256.html)
