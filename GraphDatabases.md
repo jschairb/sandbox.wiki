@@ -23,12 +23,15 @@ Most often, relationships have quantitative properties, like weight, rating, str
 
 The only rule: *no broken links*. You cannot delete a node without also deleting the relationships it's a member of.
 
+Graph relationships naturally form paths, so querying/traversing the graph involves following those paths.
+
 ## Modeling With Graphs
 
 When transitioning from a relational model, use the following guidelines:
 
 * A row is a *node*.
 * A table name is a *label*.
+* Adopt a design for _queryability_ mindset.
 
 The graph model will describe the relationship in more detail. The name of the relationship will already give an indication about it's nature. Additionally, in a graph model, the data can be normalized without sacrificing performance.
 
@@ -62,6 +65,8 @@ This is a command driven web-based client. Use it for running ad-hoc graph queri
 * `:help history` will show the command history of the browser
 
 ## Cypher
+
+When querying w/ Cypher, we frequently start with *bound nodes*, which are well known starting points in the graph. Use the `START` clause to query the underlying indexes to start exploring the rest of the graph.
 
 A simple example to create a small social graph:
 
