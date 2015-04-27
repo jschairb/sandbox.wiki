@@ -44,6 +44,8 @@ The graph model will describe the relationship in more detail. The name of the r
 Use labels to group nodes into sets. Queries can limit their scope by using these labels instead of searching the entire graph. After identifying the roles of the objects, extract the label names.
 
 [Neo4j Data Modeling Guide](http://neo4j.com/developer/guide-data-modeling/)
+[Modeling Trees with Neo4j](http://www.mail-archive.com/user@lists.neo4j.org/msg03256.html)
+[Neo4j Mailing List - search for 'tree'](https://groups.google.com/forum/?fromgroups#!searchin/neo4j/tree)
 
 ## Neo4j Browser
 
