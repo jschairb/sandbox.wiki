@@ -16,6 +16,12 @@ find **/*.rb | xargs sed -i '' 's/Goliath.env/ENVIRONMENT/'
 find . -type f -size +XXXk -exec ls -lh {} \; | awk '{ print $9 ": " $5 }' 
 ```
 
+## Parse A JSON File
+
+```text
+cat | python -c 'import json,sys;obj=json.load(sys.stdin);print obj;'
+```
+
 ## Ubuntu
 
 ### List All Installed Packages
