@@ -1,4 +1,4 @@
-In 1951, Bertrand Russell wrote an article for the New York Times detailing 10 rules for a healthy democracy in the spirit of liberalism. While the focus was on governments, I think it has many parallels with technical leadership. Here are the rules:
+In 1951, Bertrand Russell wrote an article for the New York Times detailing 10 rules for a healthy democracy in the spirit of liberalism. While the focus was on governments, I think it has many parallels with technical leadership. It also makes me wonder about the intersection between healthy democracies and healthy technical communities. Here are the rules:
 
 1. Do not feel absolutely certain of anything.
 
